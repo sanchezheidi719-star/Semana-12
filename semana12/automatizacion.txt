@@ -1,0 +1,6 @@
+Automatización simple con n8n o Telegram:
+
+- Evento que activa la automatización: una nueva causa registrada en la plataforma.
+- Mensaje que se envía: "Nueva causa creada en la plataforma, revisa la solicitud y participa si deseas apoyar".
+- Información que no debe enviarse por seguridad: cédulas, teléfonos, direcciones, comentarios sensibles o datos personales.
+- Objetivo: avisar a la comunidad de forma automática y rápida cuando aparece una nueva petición.

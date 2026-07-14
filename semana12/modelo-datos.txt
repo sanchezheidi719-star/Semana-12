@@ -1,0 +1,17 @@
+Modelo de datos simple del sistema:
+
+Entidad: Causa
+- id: identificador único de la causa.
+- titulo: nombre de la causa o petición.
+- descripcion: explicación del problema o solicitud.
+- fecha: fecha en la que se registró la causa.
+
+Función: almacena la información principal de cada petición o causa comunitaria.
+
+Entidad: Apoyo
+- id: identificador único del apoyo.
+- causa_id: referencia a la causa a la que pertenece el apoyo.
+- nombre: nombre de la persona que apoya.
+- fecha: fecha en la que se registró el apoyo.
+
+Función: registra cada apoyo recibido por una causa para contar la participación comunitaria.

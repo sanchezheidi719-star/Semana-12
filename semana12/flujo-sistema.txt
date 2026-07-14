@@ -1,0 +1,8 @@
+Flujo del sistema Petición en 3 Clics:
+
+1. Un ciudadano crea una causa y escribe su título y descripción.
+2. La causa queda registrada en la base de datos del sistema.
+3. Otros ciudadanos pueden apoyar la causa desde la plataforma.
+4. El sistema cuenta los apoyos recibidos para medir el interés comunitario.
+5. Cuando la causa alcanza el número de apoyos esperado, el sistema genera un documento PDF con la petición formal.
+6. El documento puede compartirse con autoridades, organizaciones o la comunidad para impulsar la acción.
